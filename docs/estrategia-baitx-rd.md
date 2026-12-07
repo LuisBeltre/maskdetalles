@@ -10,6 +10,7 @@
   1. **Marcas profesionales importadas** (Maxforce/Envu, Advion/Syngenta, Invict Gold). Se venden a fumigadores y en distribuidoras técnicas, con poca o ninguna comunicación al consumidor final.
   2. **Genéricos de supermercado o tienda online** (Sangha Gel, Raid gel). Se venden por precio y en el anaquel, sin anuncios propios.
   3. **Tiendas de "dropshipping" con pago contra entrega** (Selva/PreciosPro, "Cebo Exterminador" de Todo en Casa RD, Biopredatox). Son las que **se anuncian en Meta**. Usan el mismo guion: "elimina el nido en 24–48 h", envío gratis, pago al recibir y precio inflado con "descuento".
+- **BaitX lleva dos ingredientes activos: fipronil e indoxacarb.** En el mercado dominicano cada competidor usa uno solo (Sangha: abamectina; Invict: imidacloprid; Advion: indoxacarb). Esa **doble acción** es el diferenciador técnico central de la marca (ver sección 4.1).
 - **El hueco que puede ocupar BaitX:** una marca dominicana confiable con calidad profesional, precio medio, entrega rápida, atención por WhatsApp y prueba real (videos y testimonios locales). Eso queda entre el genérico barato que "no sirve" y la tienda de dropshipping que promete milagros.
 
 ---
@@ -67,7 +68,8 @@ Las marcas profesionales (Maxforce, Advion, Invict) y los genéricos (Sangha, Ra
 2. **Resultados honestos.** "Empiezas a verlas morir en 24–72 h y la colonia cae en 1–2 semanas." Promete menos que la competencia y cumple más.
 3. **Más barato que fumigar.** "Fumigar cuesta RD$2,500–6,000 y te saca de la casa. BaitX: RD$2,600 por 4 jeringas, sin olor y sin salir."
 4. **Garantía de acompañamiento.** Asesoría por WhatsApp (fotos de dónde aplicar). Si a los 15 días no ve resultados, le das una jeringa extra gratis. Cuesta poco y elimina la objeción principal.
-5. **Registro sanitario o de plaguicida visible**, si BaitX lo tiene. Ninguna tienda de dropshipping lo muestra.
+5. **Doble activo (fipronil + indoxacarb).** Funciona donde un cebo de un solo activo ya falló.
+6. **Registro sanitario o de plaguicida visible**, si BaitX lo tiene. Ninguna tienda de dropshipping lo muestra.
 
 **Clientes y mensajes:**
 
@@ -78,6 +80,23 @@ Las marcas profesionales (Maxforce, Advion, Invict) y los genéricos (Sangha, Ra
 | Mamá o papá con niños o mascotas | Miedo al spray tóxico | "Sin rociar, sin olor, en grietas fuera de su alcance." |
 | Colmados, cafeterías, comedores, salones | Riesgo con clientes e inspecciones | Pack negocio de 6 o más jeringas y precio por volumen. |
 | Airbnb y caseros | Malas reseñas | "Una cucaracha es una reseña de 1 estrella." |
+
+### 4.1 Doble activo: fipronil + indoxacarb
+
+| | Fipronil | Indoxacarb |
+|---|---|---|
+| Familia (grupo IRAC) | Fenilpirazol (2B) | Oxadiazina (22A) |
+| Cómo actúa | Bloquea el sistema nervioso (receptor GABA) | Las enzimas de la propia cucaracha lo activan y bloquea sus canales de sodio |
+| Ventaja | Efecto "dominó": la cucaracha vuelve al nido y contamina a las demás (heces, contacto, canibalismo) | Funciona con la cucaracha alemana resistente y con las que ya rechazan otros cebos |
+
+**Qué significa para el cliente:** si la cucaracha "aguanta" un activo, el otro la mata. Por eso BaitX sirve también en casas donde "ya probé de todo y nada funcionó", que es el cliente más frustrado y el más dispuesto a pagar.
+
+**Cómo comunicarlo:**
+- Lema: **"Doble activo profesional. Doble golpe a la colonia."**
+- En los anuncios: *"La mayoría de los cebos traen un solo veneno; las cucarachas se acostumbran. BaitX combina fipronil + indoxacarb: dos formas de acabar con ellas."*
+- En el empaque y la web, pon el nombre de los dos activos con su concentración (%). Ningún competidor de dropshipping dice qué contiene su producto.
+- **Precaución:** no nombres marcas de la competencia en los anuncios ("mejor que Maxforce/Advion"). Meta los rechaza y hay riesgo legal con las marcas. Compara con "otros cebos" en general.
+- **Producto para fumigadores:** el doble activo también sirve para rotar productos en programas profesionales. Es un buen argumento para venderle al por mayor a fumigadores independientes.
 
 ---
 
@@ -105,7 +124,8 @@ Las marcas profesionales (Maxforce, Advion, Invict) y los genéricos (Sangha, Ra
 3. **Testimonio dominicano:** una señora en su cocina: "Probé de todo, esto sí funcionó."
 4. **"¿Dónde se esconden?":** educativo, 5 lugares donde vive la colonia. Funciona como gancho y como prueba de autoridad.
 5. **Oferta directa:** unboxing de 4 jeringas, "Pago cuando llega, RD$2,600" y el sello de garantía.
-6. **Negocio:** dueño de un colmado o cafetería: "No puedo tener una cucaracha delante de un cliente."
+6. **"Ya probé de todo":** una persona tira a la basura otros cebos y aerosoles. Mensaje: "Si las cucarachas ya no le hacen caso a tu cebo, necesitas doble activo".
+7. **Negocio:** dueño de un colmado o cafetería: "No puedo tener una cucaracha delante de un cliente."
 
 **Reglas:** el gancho va en los primeros 2 segundos; usa subtítulos (la mayoría lo ve sin sonido) y español dominicano natural. No muestres cucarachas muertas en primer plano por mucho tiempo: Meta puede limitar contenido "desagradable". Evita prometer "100 % seguro" o "elimina en 24 h", porque pueden rechazar el anuncio y además generan devoluciones.
 
@@ -147,7 +167,8 @@ Las marcas profesionales (Maxforce, Advion, Invict) y los genéricos (Sangha, Ra
 ## 8. Requisitos y riesgos
 
 - **Registro de plaguicida:** en RD, los plaguicidas se registran en el Departamento de Sanidad Vegetal del Ministerio de Agricultura (Ley 311-68 y Reglamento 322-88). Confirma que BaitX esté registrado o que lo esté su importador. Te protege de decomisos y es un argumento de venta que la competencia no tiene.
-- **Ingrediente activo:** pon en la web y en la etiqueta el activo y su concentración (por ejemplo, fipronil, imidacloprid, indoxacarb o abamectina), con las instrucciones y precauciones. Sube la confianza y baja los rechazos en Meta.
+- **Ingredientes activos (fipronil + indoxacarb):** pon en la etiqueta y en la web la concentración de cada uno, las instrucciones, las precauciones y el número de registro. Revisa que el registro en Sanidad Vegetal cubra **la mezcla de los dos activos**, no solo cada activo por separado.
+- **Fipronil y mascotas:** el fipronil es muy tóxico para peces y abejas y puede intoxicar a gatos y perros si lo comen en cantidad. En la web y en los anuncios **no digas "seguro para mascotas"**. Di que se aplica en grietas fuera de su alcance y siguiendo la etiqueta.
 - **Afirmaciones de salud:** cambia en la web "¿Es seguro con niños? Sí" por "Se aplica en grietas, fuera del alcance de niños y mascotas; sigue las instrucciones de la etiqueta".
 
 ---
