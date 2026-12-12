@@ -24,7 +24,7 @@
 | **Maxforce** (Envu, antes Bayer) | Profesional | 30 g | No se confirmó precio en RD | Fumigadores, importadores | Marca reconocida, efecto dominó |
 | **Advion** (Syngenta, indoxacarb 0.6 %) | Profesional | 30 g | No se confirmó en RD (se trae por Amazon o courier) | Courier, fumigadores | Funciona incluso con cucarachas que rechazan el cebo |
 | **Raid gel** | Masivo | 3 g | No se confirmó en RD | Supermercados | Marca conocida |
-| **Selva** (PreciosPro) | Dropshipping | **10 g** (jeringa genérica, ver 2.1) | — | Tienda online + anuncios | "Elimina el nido completo en 24–48 h", envío gratis, pago al recibir |
+| **Selva** (PreciosPro) | Dropshipping | **10 g** (jeringa genérica, ver 2.1) | **Combo de 2 jeringas (20 g): RD$1,495** | Tienda online + anuncios | "Elimina el nido completo en 24–48 h", envío gratis, pago al recibir |
 | **Cebo Exterminador** (Todo en Casa RD) | Dropshipping | Jeringa | RD$1,700 "en oferta" (agotado) | Tienda online + anuncios | Oferta y escasez |
 | **Biopredatox** | Dropshipping | Jeringa | — | Tienda online + anuncios | "Extermina" |
 | **Fumigación profesional** (sustituto) | Servicio | — | RD$2,500–6,000 por vivienda | Empresas de control de plagas | Solución completa |
@@ -39,7 +39,22 @@ Foto de una jeringa de Selva comprada en el mercado:
 - **Lo que significa:** el cliente recibe un producto que parece casero. Eso da poca confianza para volver a comprar y deja a BaitX tres ventajas fáciles: **más producto** (30 g contra 10 g), **un envase con marca y etiqueta completa** y **dos activos declarados**.
 
 **Cómo usarlo, sin nombrar a Selva en anuncios ni en la web:**
-- **Precio por gramo:** al precio actual, una jeringa BaitX sale a RD$550–700, entre RD$18 y RD$23 por gramo. Si una jeringa de 10 g de la competencia se vende a más de RD$600, cuesta el triple por gramo. **Falta confirmar el precio de Selva** para cerrar esta comparación.
+- **Precio por gramo (confirmado):** el combo de Selva son 2 jeringas de 10 g (20 g) por **RD$1,495**, es decir, **RD$74.75 por gramo**.
+
+| | Gramos | Precio | RD$ por gramo |
+|---|---|---|---|
+| Selva, combo de 2 | 20 g | RD$1,495 | **74.75** |
+| BaitX, 2 jeringas | 60 g | RD$1,400 | **23.33** |
+| BaitX, 4 jeringas | 120 g | RD$2,600 | **21.67** |
+| BaitX, 6 jeringas | 180 g | RD$3,300 | **18.33** |
+
+  El pack de 2 de BaitX cuesta **RD$95 menos** y trae **el triple de gel** (60 g contra 20 g). Por gramo, Selva es **3.2 veces más cara**.
+- **Recomendación de precio:** deja el pack de 2 en RD$1,400. Queda justo por debajo del combo de la competencia, que es lo que el cliente ya vio en sus anuncios, y es el argumento más fácil de entender. No hace falta bajar el precio. Si necesitas más margen, prueba el pack de 2 a RD$1,495 con envío gratis: así igualas el precio y das el triple de producto.
+- **Texto para anuncios** (sin nombrar a Selva):
+  - *"Otros te venden 20 g por RD$1,495. BaitX te da 60 g por RD$1,400."*
+  - *"El triple de gel, dos activos profesionales y menos dinero. Pagas al recibir."*
+  - En imagen: tres jeringas genéricas de 10 g al lado de una BaitX de 30 g con el texto "= 1 BaitX".
+  - Antes de publicar, confirma con una báscula que cada jeringa BaitX trae 30 g netos. Una comparación de cantidad tiene que ser exacta.
 - **Creativo "Mira lo que te llega":** una jeringa genérica sin etiqueta al lado de BaitX con su etiqueta, sus 30 g y sus dos activos. Texto: *"¿Sabes qué contiene tu cebo? BaitX te lo dice en la etiqueta."*
 - **El envase es parte del producto.** Con una etiqueta con marca, activos, modo de uso, advertencias, registro y número de WhatsApp, el cliente lo enseña a otros y te recompra. Una jeringa sin etiqueta no hace ninguna de las dos cosas.
 
