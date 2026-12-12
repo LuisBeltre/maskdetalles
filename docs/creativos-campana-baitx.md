@@ -100,3 +100,38 @@ Formatos: **1080×1350 (4:5)** para el feed y **1080×1920 (9:16)** para histori
 - El nombre o la marca de un competidor.
 
 **Sí puedes decir:** "se aplica en grietas, fuera del alcance de niños y mascotas", "acaba con la colonia", "resultados desde los primeros días", "doble activo profesional" y "sigue las instrucciones de la etiqueta".
+
+---
+
+## 5. Lo que está pautando la competencia (Selva, diciembre 2026)
+
+Tres anuncios de Selva vistos en Facebook e Instagram:
+
+| Anuncio | Gancho | Oferta |
+|---|---|---|
+| "Aplica esto → Recibe esto" | Antes y después con **hormigas caricatura con gorros navideños** huyendo | "Oferta de Navidad · Pago al recibir", botón "Comprar la oferta" |
+| "Nadie lo pide de regalo. Todo el mundo lo agradece." | Una **abuela dominicana** riendo mientras abre la jeringa como regalo de Navidad, frente al arbolito | **4 jeringas + 2 GRATIS por RD$2,350** |
+| "Desalojo en tu cocina" | **Hormigas caricatura con maletas** y un letrero "NOS FUIMOS" | **4 jeringas: RD$2,340**, y en el texto: "Elimina TODAS las hormigas **o te devolvemos** [el dinero]" |
+
+**Qué les funciona y conviene aprender:**
+1. **Plagas caricatura en 3D, graciosas y no asquerosas.** Meta las muestra más (no son contenido "desagradable"), la gente las comparte y comunican el resultado ("se van") sin mostrar insectos reales.
+2. **Navidad y Nochebuena como motivo de urgencia:** la cena familiar y las visitas.
+3. **El ángulo de regalo:** cambia el tono del producto de "veneno" a "detalle útil para la casa".
+4. **Oferta por cantidad de jeringas** ("4 + 2 gratis") y **garantía de devolución**.
+
+**Dónde son débiles:**
+- Los anuncios ahora hablan de **hormigas**. En cucarachas, que es el nicho de BaitX, el mensaje navideño queda libre.
+- Comparan **número de jeringas, no gramos**. Si su jeringa sigue siendo de 10 g, el pack de 6 son unos 60 g por RD$2,350 (≈RD$39/g). Los 4 de BaitX son 120 g por RD$2,600 (≈RD$22/g). **El mensaje de BaitX es "Cuenta gramos, no jeringas".**
+- Sus imágenes muestran una etiqueta con marca, pero la jeringa real que se recibe es genérica y sin etiqueta. Es una promesa que la entrega no cumple.
+
+**Cuidado:** en precio por unidad, Selva parece más barato (6 jeringas a RD$2,350 contra 6 BaitX a RD$3,300). Por eso **todos** los anuncios de BaitX con precio deben mostrar los gramos.
+
+### Creativos navideños de BaitX (con ganchos propios, sin copiar los suyos)
+- **N1 · "Las cucarachas no están invitadas a la Nochebuena":** cucarachas caricatura con gorros navideños se van con sus maletas de un comedor dominicano listo para la cena. CTA: "Pedir antes del 24".
+- **N2 · "Cuenta gramos, no jeringas":** el combo de 60 g, la báscula y el doble activo.
+- **N3 · "Esta Navidad, ellas se mudan"** (historia): cucarachas caricatura en la acera con su letrero "NOS BOTARON". Franja: "Llega antes de Nochebuena".
+
+### Recomendaciones de oferta para diciembre
+- **Combo Navidad:** 2 combos (4 jeringas, 120 g) por RD$2,600. Contra el "4 + 2 gratis" de la competencia, BaitX da el doble de gramos.
+- **Fecha límite de entrega:** "Pide antes del [día] y te llega antes de Nochebuena". Pon una fecha real, según lo que tarde tu mensajería.
+- **Garantía:** la competencia ofrece devolver el dinero. La "jeringa extra gratis" de BaitX es más barata de cumplir. Si la operación lo aguanta, "o te devolvemos tu dinero" compite de igual a igual.
